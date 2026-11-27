@@ -1,7 +1,14 @@
-> **Experimental Kaythem maintenance fork — not a production release.**
-> This fork is maintained by Kaythem and is separate from upstream libp2p.
-> No Kaythem ML-DSA identity or post-quantum channel is implemented here yet.
-> Public availability is not a security audit or a claim of production readiness.
+> **Kaythem-maintained Rust libp2p fork — post-quantum development and qualification in progress.**
+
+This repository is maintained by Kaythem as an independent fork of upstream rust-libp2p, focused on reusable post-quantum cryptographic identities, authenticated secure transports, and networking security improvements.
+
+The development project supports ML-DSA-44, ML-DSA-65, and ML-DSA-87 identity capabilities and is progressing through integration and security qualification of selected Noise and QUIC profiles. Features available in this public branch may differ from those completed in Kaythem's private development workspace.
+
+**Production readiness is not yet established.** Public availability, successful component tests, and individual cryptographic integrations do not constitute a complete security audit or production release qualification.
+
+See [fork status and publication rules](https://github.com/Kaythem/rust-libp2p/blob/kaythem/identity-v1/KAYTHEM.md) and the [security reporting policy](https://github.com/Kaythem/rust-libp2p/blob/kaythem/identity-v1/SECURITY.md).
+
+The upstream README follows.
 > See [fork status and publication rules](KAYTHEM.md) and the
 > [security reporting policy](SECURITY.md). The upstream README follows.
 
