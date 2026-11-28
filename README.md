@@ -1,9 +1,64 @@
-> **Experimental Kaythem maintenance fork — not a production release.**
-> This fork is maintained by Kaythem and is separate from upstream libp2p.
-> No Kaythem ML-DSA identity or post-quantum channel is implemented here yet.
-> Public availability is not a security audit or a claim of production readiness.
-> See [fork status and publication rules](KAYTHEM.md) and the
-> [security reporting policy](SECURITY.md). The upstream README follows.
+# Kaythem rust-libp2p
+
+An experimental Kaythem-maintained fork of
+[libp2p/rust-libp2p](https://github.com/libp2p/rust-libp2p), supporting maintenance
+work and the development of post-quantum peer-to-peer networking.
+
+**The current public branch contains maintenance patches, not a published
+post-quantum networking implementation or production release.**
+
+[Maintained branch and patch details](KAYTHEM.md) ·
+[Security reporting](SECURITY.md) ·
+[Upstream project](https://libp2p.io)
+
+## Current public scope
+
+The maintained branch is `kaythem/identity-v1`, based on upstream commit
+[`2fed78f`](https://github.com/libp2p/rust-libp2p/commit/2fed78f074af91e0c7440eedd08b8f898ad4a3fe).
+It includes the reviewed GossipSub PRUNE backport documented in
+[KAYTHEM.md](KAYTHEM.md), with upstream attribution and matching package metadata.
+
+The existing libp2p transport, multiplexing, routing and protocol components are
+retained. Fork-specific changes and their validation must be assessed at their
+exact published revisions; upstream release badges do not certify this fork.
+
+## Post-quantum development
+
+The development direction includes ML-DSA-44, ML-DSA-65 and ML-DSA-87 identities,
+with signature selection kept separate from Noise and QUIC/TLS channel profiles.
+Networking authenticates peer keys; applications remain responsible for deciding
+which peers they trust and what those peers may do.
+
+**ML-DSA identities, post-quantum Noise and post-quantum QUIC/TLS are not included
+in this public branch.** They must not be inferred from the branch name, project
+direction or results obtained against a different development revision. Reviewed
+implementation, reproducible conformance and explicit compatibility information
+must accompany any future public delivery.
+
+## Using and assessing this fork
+
+- Pin dependencies to an exact reviewed commit rather than a moving branch.
+- Consult [KAYTHEM.md](KAYTHEM.md) for the maintained patch and its validation scope.
+- Treat the upstream documentation and examples below as upstream guidance;
+  they do not establish availability of a Kaythem-specific feature.
+- Public visibility and successful compilation do not establish a security audit,
+  production readiness or post-quantum interoperability.
+
+## Security and licensing
+
+Report security findings through the confidential channels in
+[SECURITY.md](SECURITY.md). Please do not disclose vulnerabilities in public
+issues, pull requests or comments.
+
+The fork preserves the upstream [MIT license](LICENSE), copyright notices and
+attribution. The upstream maintainers and users listed below describe the
+upstream project, not endorsement of this fork.
+
+---
+
+## Upstream README
+
+The upstream README is retained below for reference.
 
 # Central repository for work on libp2p
 
